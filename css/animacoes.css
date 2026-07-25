@@ -1,0 +1,177 @@
+@keyframes entradaCartao {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.cartaoNota {
+  animation: entradaCartao 0.35s ease;
+}
+
+@keyframes pulsarNeon {
+  0%, 100% {
+    box-shadow: 0 0 8px var(--azul-neon);
+  }
+  50% {
+    box-shadow: 0 0 18px var(--azul-neon);
+  }
+}
+
+.botaoNovaNota:active {
+  transform: scale(0.97);
+}
+
+@keyframes brilhoLogo {
+  0%, 100% {
+    text-shadow: 0 0 8px var(--azul-neon), 0 0 16px var(--azul-neon);
+  }
+  50% {
+    text-shadow: 0 0 14px var(--azul-neon), 0 0 26px var(--azul-neon);
+  }
+}
+
+.logoDestaque {
+  animation: brilhoLogo 3s ease-in-out infinite;
+}
+
+@keyframes entrarModal {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.editorConteudo {
+  animation: entrarModal 0.25s ease;
+}
+
+@keyframes entrarNotificacao {
+  from {
+    opacity: 0;
+    transform: translateX(60px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes sairNotificacao {
+  from {
+    opacity: 1;
+    transform: translateX(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateX(60px);
+  }
+}
+
+.notificacaoConquista {
+  animation: entrarNotificacao 0.35s ease;
+}
+
+.notificacaoConquista.saindo {
+  animation: sairNotificacao 0.35s ease forwards;
+}
+
+@keyframes preencherXp {
+  from {
+    filter: brightness(1);
+  }
+  50% {
+    filter: brightness(1.6);
+  }
+  to {
+    filter: brightness(1);
+  }
+}
+
+.progressoXp.animando {
+  animation: preencherXp 0.6s ease;
+}
+
+@keyframes entrarTerminal {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.terminalNeon.visivel {
+  display: flex;
+  animation: entrarTerminal 0.3s ease;
+}
+
+@keyframes piscarCursor {
+  0%, 50% {
+    opacity: 1;
+  }
+  51%, 100% {
+    opacity: 0;
+  }
+}
+
+.terminalEntrada::placeholder {
+  opacity: 0.5;
+}
+
+@keyframes girarSalvando {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.indicadorSalvando {
+  display: inline-block;
+  animation: girarSalvando 0.8s linear infinite;
+}
+
+.itemMenu {
+  transition: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.cartaoNota,
+.acoesCartao button,
+.botaoModoFoco,
+.botaoSom,
+.corOpcao,
+.botaoFavoritar,
+.botaoFixar,
+.botaoFecharEditor {
+  transition: all 0.2s ease;
+}
+
+@keyframes flutuarSuave {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+.avatarJogador {
+  animation: flutuarSuave 4s ease-in-out infinite;
+}
+
+.reduzirAnimacoes * {
+  animation: none !important;
+  transition: none !important;
+}

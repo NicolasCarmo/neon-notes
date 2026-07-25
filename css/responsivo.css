@@ -1,0 +1,149 @@
+@media (max-width: 1024px) {
+  .barraLateral {
+    width: 220px;
+  }
+
+  .listaNotas {
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  }
+
+  .terminalNeon {
+    width: 320px;
+  }
+}
+
+@media (max-width: 768px) {
+  .app {
+    flex-direction: column;
+  }
+
+  .barraLateral {
+    width: 100%;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    padding: 14px 16px;
+    gap: 12px;
+    border-right: none;
+    border-bottom: 1px solid var(--borda-suave);
+  }
+
+  .logo {
+    font-size: 18px;
+  }
+
+  .botaoNovaNota {
+    padding: 10px 14px;
+    font-size: 13px;
+  }
+
+  .menuLateral {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 6px;
+    width: 100%;
+  }
+
+  .itemMenu {
+    font-size: 12px;
+    padding: 8px 10px;
+  }
+
+  .cabecalho {
+    padding: 14px 16px;
+    gap: 12px;
+  }
+
+  .campoPesquisa {
+    order: 3;
+    min-width: 100%;
+  }
+
+  .painelJogador {
+    flex: 1;
+    justify-content: space-between;
+  }
+
+  .infoNivel {
+    min-width: 100px;
+  }
+
+  .barraXp {
+    width: 100px;
+  }
+
+  .avatarJogador {
+    width: 34px;
+    height: 34px;
+    font-size: 15px;
+  }
+
+  .areaPrincipal {
+    padding: 18px;
+  }
+
+  .listaNotas {
+    grid-template-columns: 1fr;
+  }
+
+  .editorConteudo {
+    width: 94vw;
+    max-height: 92vh;
+    padding: 18px;
+  }
+
+  .campoTitulo {
+    font-size: 17px;
+  }
+
+  .campoConteudo {
+    min-height: 180px;
+  }
+
+  .terminalNeon {
+    width: 92vw;
+    right: 4vw;
+    bottom: 14px;
+    max-height: 280px;
+  }
+}
+
+@media (max-width: 480px) {
+  .painelJogador {
+    gap: 10px;
+  }
+
+  .botaoModoFoco,
+  .botaoSom {
+    padding: 7px 10px;
+    font-size: 11px;
+  }
+
+  .infoNivel {
+    display: none;
+  }
+
+  .ferramentasEditor {
+    gap: 8px;
+  }
+
+  .seletorCategoria {
+    font-size: 12px;
+    padding: 7px 8px;
+  }
+
+  .rodapeEditor {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .notificacaoConquista {
+    min-width: 0;
+    width: 88vw;
+  }
+
+  .containerNotificacoes {
+    right: 6vw;
+    left: 6vw;
+  }
+}

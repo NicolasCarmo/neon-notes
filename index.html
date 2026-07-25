@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Neon Notes</title>
+<link rel="stylesheet" href="css/estilo.css">
+<link rel="stylesheet" href="css/animacoes.css">
+<link rel="stylesheet" href="css/responsivo.css">
+</head>
+<body>
+
+<div class="app">
+
+<aside class="barraLateral">
+<div class="logo">
+<span class="logoTexto">NEON</span>
+<span class="logoDestaque">NOTES</span>
+</div>
+
+<button class="botaoNovaNota" id="botaoNovaNota">
+<span>+ Nova Nota</span>
+</button>
+
+<nav class="menuLateral">
+<button class="itemMenu ativo" data-filtro="todas">Todas as Notas</button>
+<button class="itemMenu" data-filtro="favoritas">Favoritas</button>
+<button class="itemMenu" data-filtro="fixadas">Fixadas</button>
+<button class="itemMenu" data-filtro="missoes">Missões</button>
+<button class="itemMenu" data-filtro="conquistas">Conquistas</button>
+<button class="itemMenu" data-filtro="configuracoes">Configurações</button>
+</nav>
+
+<button class="botaoModoFoco" id="botaoAbrirTerminal">Terminal Neon</button>
+</aside>
+
+<div class="conteudoPrincipal">
+
+<header class="cabecalho">
+<div class="campoPesquisa">
+<input type="text" id="campoPesquisa" placeholder="Pesquisar notas...">
+</div>
+
+<div class="painelJogador">
+<div class="infoNivel">
+<span id="nomeNivel">Novato Digital</span>
+<div class="barraXp">
+<div class="progressoXp" id="progressoXp"></div>
+</div>
+<span id="valorXp">0 XP</span>
+</div>
+
+<button class="botaoModoFoco" id="botaoModoFoco">Modo Foco</button>
+<button class="botaoSom" id="botaoSom">Som</button>
+
+<div class="avatarJogador">
+<span>👾</span>
+</div>
+</div>
+</header>
+
+<main class="areaPrincipal" id="areaPrincipal">
+<div class="barraFerramentas" id="barraFerramentas">
+<select id="seletorOrdenacao">
+<option value="recentes">Mais recentes</option>
+<option value="antigas">Mais antigas</option>
+<option value="alfabetica">Ordem alfabética</option>
+<option value="favoritas">Favoritas primeiro</option>
+</select>
+<select id="seletorCategoriaFiltro">
+<option value="todas">Todas categorias</option>
+<option value="estudos">Estudos</option>
+<option value="trabalho">Trabalho</option>
+<option value="projetos">Projetos</option>
+<option value="jogos">Jogos</option>
+<option value="pessoal">Pessoal</option>
+</select>
+</div>
+
+<div class="listaNotas" id="listaNotas"></div>
+
+<div class="mensagemVazia" id="mensagemVazia">
+<p>Nenhuma nota encontrada</p>
+<span>Clique em "Nova Nota" para começar</span>
+</div>
+</main>
+
+</div>
+</div>
+
+<div class="editorNota" id="editorNota">
+<div class="editorConteudo">
+<input type="text" id="tituloNota" placeholder="Título da nota" class="campoTitulo">
+
+<div class="ferramentasEditor">
+<select id="categoriaNota" class="seletorCategoria">
+<option value="estudos">Estudos</option>
+<option value="trabalho">Trabalho</option>
+<option value="projetos">Projetos</option>
+<option value="jogos">Jogos</option>
+<option value="pessoal">Pessoal</option>
+</select>
+
+<div class="seletorCor" id="seletorCor">
+<span class="corOpcao" data-cor="azul"></span>
+<span class="corOpcao" data-cor="roxo"></span>
+<span class="corOpcao" data-cor="rosa"></span>
+<span class="corOpcao" data-cor="verde"></span>
+</div>
+
+<button class="botaoFavoritar" id="botaoFavoritar">★</button>
+<button class="botaoFixar" id="botaoFixar">📌</button>
+<button class="botaoFecharEditor" id="botaoFecharEditor">✕</button>
+</div>
+
+<textarea id="conteudoNota" class="campoConteudo" placeholder="Escreva sua nota..."></textarea>
+
+<div class="rodapeEditor">
+<span id="contadorPalavras">0 palavras</span>
+<span id="contadorCaracteres">0 caracteres</span>
+<span id="dataUltimaAlteracao"></span>
+</div>
+</div>
+</div>
+
+<div class="modoFocoOverlay" id="modoFocoOverlay">
+<div class="focoConteudo">
+<span id="cronometroFocoTexto">25:00</span>
+<div class="barraXp foco">
+<div class="progressoXp" id="progressoFoco"></div>
+</div>
+<div class="botoesFoco">
+<button id="botaoIniciarFoco" class="botaoModoFoco">Iniciar</button>
+<button id="botaoSairFoco" class="botaoModoFoco">Sair</button>
+</div>
+</div>
+</div>
+
+<div class="terminalNeon" id="terminalNeon">
+<div class="terminalCabecalho">
+<span>Terminal Neon</span>
+<button id="botaoFecharTerminal">✕</button>
+</div>
+<div class="terminalSaida" id="terminalSaida"></div>
+<input type="text" id="terminalEntrada" class="terminalEntrada" placeholder="Digite um comando...">
+</div>
+
+<div class="containerNotificacoes" id="containerNotificacoes"></div>
+
+<script src="js/armazenamento.js"></script>
+<script src="js/gamificacao.js"></script>
+<script src="js/conquistas.js"></script>
+<script src="js/missoes.js"></script>
+<script src="js/sons.js"></script>
+<script src="js/configuracoes.js"></script>
+<script src="js/terminal.js"></script>
+<script src="js/notas.js"></script>
+<script src="js/principal.js"></script>
+</body>
+</html>
